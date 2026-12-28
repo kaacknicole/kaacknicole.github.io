@@ -6,6 +6,7 @@ description:
 ---
 <div class="post">
 <p>Moderated dialogue with Ulrike Müller, <a href="https://brooklynrail.org/event/2026/09/22/ulrike-mueller/" target="_blank" rel="noopener">The New Social Environment #1379</a>, <i>Brooklyn Rail</i>, New York, September 2026</p> 
+  <br>
  <p>Moderated dialogue with Tyler Coburn, Wendy's Subway, New York, March 2026</p>
  <br>
   <p>Exhibition talk with Lucas Blalock and Julia Rommel, Bureau, New York, February 2026</p>
